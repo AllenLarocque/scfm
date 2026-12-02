@@ -14,7 +14,7 @@ defineModule(sim, list(
   documentation = list("README.txt", "ageModule.Rmd"),
   reqdPkgs = list("httr2", "RColorBrewer", "sf", "terra",
                   "PredictiveEcology/LandR@development",
-                  "PredictiveEcology/scfmutils@development (>= 2.0.1)"),
+                  "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.1)"),
   parameters = rbind(
     defineParameter("initialAge", "numeric", 99.0, 0, 1e4,
                     "initial age"),

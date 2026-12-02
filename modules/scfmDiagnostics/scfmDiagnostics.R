@@ -20,7 +20,7 @@ defineModule(sim, list(
   reqdPkgs = list(
     "data.table", "ggplot2", "gridExtra", "qs2", "terra",
     "PredictiveEcology/reproducible@development (>= 3.0.0)",
-    "PredictiveEcology/scfmutils@development (>= 2.0.9.9004)",
+    "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.9.9004)",
     "PredictiveEcology/SpaDES.core@development (>= 3.0.3.9003)"
   ),
   parameters = bindrows(

@@ -26,7 +26,7 @@ defineModule(sim, list(
   reqdPkgs = list(
     "httr2", "PredictiveEcology/LandR (>= 1.1.1)",
     "purrr",
-    "PredictiveEcology/scfmutils@development (>= 2.0.4)",
+    "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.4)",
     "reproducible", "sf", "terra"
   ),
   parameters = rbind(

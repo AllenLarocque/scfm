@@ -14,7 +14,7 @@ defineModule(sim, list(
   reqdPkgs = list(
     "sf", "SpaDES.tools", "terra",
     "PredictiveEcology/LandR (>= 1.1.1)",
-    "PredictiveEcology/scfmutils@development (>= 2.0.9.9008)"
+    "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.9.9008)"
   ),
   loadOrder = list(after = c("scfmLandcoverInit", "scfmRegime", "scfmDriver"),
                    before = c("scfmEscape", "scfmSpread")),
