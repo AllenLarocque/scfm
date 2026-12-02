@@ -20,7 +20,7 @@ defineModule(sim, list(
                   "PredictiveEcology/LandR (>= 1.1.1)",
                   "PredictiveEcology/pemisc@development",
                   "PredictiveEcology/reproducible@development",
-                  "PredictiveEcology/scfmutils@development (>= 2.0.7)",
+                  "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.7)",
                   "PredictiveEcology/SpaDES.tools (>= 1.0.2.9001)"),
   parameters = rbind(
     defineParameter("buffDist", "numeric", 5e3, 0, 1e5,

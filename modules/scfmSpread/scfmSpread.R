@@ -19,7 +19,7 @@ defineModule(sim, list(
                   "PredictiveEcology/LandR (>= 1.1.1)",
                   "PredictiveEcology/reproducible@development",
                   "PredictiveEcology/SpaDES.tools (>= 2.0.7)",
-                  "PredictiveEcology/scfmutils@development (>= 2.0.9.9008)"),
+                  "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.9.9008)"),
   parameters = rbind(
     defineParameter("dataYear", "numeric", 2011, 1985, 2020,
                     desc = paste("used to select the year of landcover data used to create",

@@ -16,7 +16,7 @@ defineModule(sim, list(
   documentation = list("README.md", "scfmRegime.Rmd"), ## same file
   reqdPkgs = list(
     "dplyr", "httr2", "reproducible", "sf", "terra",
-    "PredictiveEcology/scfmutils@development (>= 2.0.1)"
+    "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.1)"
   ),
   loadOrder = list(after = c("scfmLandcoverInit"),
                    before = c("scfmDriver", "scfmIgnition", "scfmEscape", "scfmSpread")),

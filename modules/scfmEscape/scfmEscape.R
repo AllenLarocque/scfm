@@ -19,7 +19,7 @@ defineModule(sim, list(
   reqdPkgs = list("data.table",
                   "PredictiveEcology/LandR (>= 1.1.1)",
                   "PredictiveEcology/reproducible@development",
-                  "PredictiveEcology/scfmutils@development (>= 2.0.9.9008)",
+                  "AllenLarocque/scfmutils@2ba92c482e4e4e4742c31d47583505414d33ea8c (>= 2.0.9.9008)",
                   "sf",
                   "PredictiveEcology/SpaDES.tools@development",
                   "terra"),
